@@ -8,7 +8,7 @@
   const LOCAL_KEY = 'nexer-speeddating-mine';
 
   const DAYS = [
-    { key: '1216', full: 'Onsdag 16 december', short: 'Onsdag 16/12', end: 12 * 60 },
+    { key: '1216', full: 'Onsdag 16 december', short: 'Onsdag 16/12', end: 11 * 60 + 15 },
   ];
 
   const pad = (n) => (n < 10 ? '0' + n : '' + n);
